@@ -170,7 +170,7 @@ function SearchPage() {
 
     const response = await axios({
       method: "get",
-      url: `${process.env.REACT_APP_DONG10_BASEURL}/products/search`,
+      url: `${import.meta.env.REACT_APP_DONG10_BASEURL}/products/search`,
       params: { keyword: keyword, sortBy: "newer" },
       headers: {
         Authorization: `Bearer ${accessToken}`,
@@ -190,7 +190,7 @@ function SearchPage() {
   const handleCartClick = async (item: any) => {
     try {
       const token = localStorage.getItem("accessToken");
-      const response = await fetch(`${process.env.REACT_APP_DONG10_BASEURL}/carts/productNumber/${item.productNumber}`, {
+      const response = await fetch(`${import.meta.env.REACT_APP_DONG10_BASEURL}/carts/productNumber/${item.productNumber}`, {
         method: 'POST',
         headers: {
           'Authorization': `Bearer ${token}`,
@@ -216,7 +216,7 @@ function SearchPage() {
       try {
         const token = localStorage.getItem("accessToken");
         // 백엔드에서 하트 생성
-        const response = await fetch(`${process.env.REACT_APP_DONG10_BASEURL}/hearts/product/${item.productNumber}`, {
+        const response = await fetch(`${import.meta.env.REACT_APP_DONG10_BASEURL}/hearts/product/${item.productNumber}`, {
           method: 'POST',
           headers: {
             'Authorization': `Bearer ${token}`,
@@ -250,7 +250,7 @@ function SearchPage() {
         console.log("isHeart==true");
         const token = localStorage.getItem("accessToken");
         // 백엔드에서 하트 삭제
-        const response = await fetch(`${process.env.REACT_APP_DONG10_BASEURL}/hearts/product/${item.productNumber}`, {
+        const response = await fetch(`${import.meta.env.REACT_APP_DONG10_BASEURL}/hearts/product/${item.productNumber}`, {
           method: 'DELETE',
           headers: {
             'Authorization': `Bearer ${token}`,

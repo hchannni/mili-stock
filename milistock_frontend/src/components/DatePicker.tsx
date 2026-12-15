@@ -1,5 +1,5 @@
 import styled from "styled-components";
-import ReactDatePicker from "react-datepicker";
+import ReactDatePickerImport from "react-datepicker";
 import { useState } from "react";
 import { ko } from "date-fns/esm/locale"; //한국어 설정
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
@@ -10,6 +10,12 @@ import moment from "moment";
 
 import "react-datepicker/dist/react-datepicker.css";
 import "../datePickerWrapper.css";
+
+// react-datepicker v4 is CommonJS (exports.default). Webpack unwrapped that
+// automatically; Vite can hand back the whole module object, so unwrap it here.
+const ReactDatePicker =
+  (ReactDatePickerImport as unknown as { default?: typeof ReactDatePickerImport })
+    .default ?? ReactDatePickerImport;
 
 interface ContainerProps {
   error: boolean;

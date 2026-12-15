@@ -76,7 +76,7 @@ function UpdateUserInfo() {
     // 2. 회원가입 API Call
     const response = await axios({
       method: "post",
-      url: `${process.env.REACT_APP_DONG10_BASEURL}/members/edit/infoChange`,
+      url: `${import.meta.env.REACT_APP_DONG10_BASEURL}/members/edit/infoChange`,
       data: data,
       headers: {
         Authorization: `Bearer ${accessToken}`,

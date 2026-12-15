@@ -103,7 +103,7 @@ function LikeProductPage() {
         const token = localStorage.getItem("accessToken");
 
         const response = await fetch(
-          `${process.env.REACT_APP_DONG10_BASEURL}/hearts/products`,
+          `${import.meta.env.REACT_APP_DONG10_BASEURL}/hearts/products`,
           {
             method: "GET",
             headers: {
@@ -145,7 +145,7 @@ function LikeProductPage() {
     try {
       const token = localStorage.getItem("accessToken");
       const response = await fetch(
-        `${process.env.REACT_APP_DONG10_BASEURL}/carts/productNumber/${item.productNumber}`,
+        `${import.meta.env.REACT_APP_DONG10_BASEURL}/carts/productNumber/${item.productNumber}`,
         {
           method: "POST",
           headers: {
@@ -173,7 +173,7 @@ function LikeProductPage() {
       const token = localStorage.getItem("accessToken");
       // 백엔드에서 하트 삭제
       const response = await fetch(
-        `${process.env.REACT_APP_DONG10_BASEURL}/hearts/product/${item.productNumber}`,
+        `${import.meta.env.REACT_APP_DONG10_BASEURL}/hearts/product/${item.productNumber}`,
         {
           method: "DELETE",
           headers: {

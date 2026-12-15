@@ -37,7 +37,7 @@ function FindIdPage() {
   const onSubmit = async (data: any) => {
     const response = await axios({
       method: "post",
-      url: `${process.env.REACT_APP_DONG10_BASEURL}/members/help/idInquiry`,
+      url: `${import.meta.env.REACT_APP_DONG10_BASEURL}/members/help/idInquiry`,
       data: data,
     });
 

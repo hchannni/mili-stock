@@ -170,7 +170,7 @@ function BottomSheet(props: BottomSheetProps) {
 
     const response = await axios({
       method: "get",
-      url: `${process.env.REACT_APP_DONG10_BASEURL}/${props.url}`,
+      url: `${import.meta.env.REACT_APP_DONG10_BASEURL}/${props.url}`,
       params: { ...props.params, sortBy: sortValue },
       headers: {
         Authorization: `Bearer ${accessToken}`,

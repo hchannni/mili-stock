@@ -56,7 +56,7 @@ function JoinPage2() {
 
     const response = await axios({
       method: "post",
-      url: `${process.env.REACT_APP_DONG10_BASEURL}/members/idDuplicate`,
+      url: `${import.meta.env.REACT_APP_DONG10_BASEURL}/members/idDuplicate`,
       data: JSON.stringify(obj),
       headers: { "Content-Type": "application/json" },
     });

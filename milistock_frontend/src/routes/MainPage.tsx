@@ -102,7 +102,7 @@ function MainPage() {
         // Send a request to your backend API to get all hearts for the current user
         const token = localStorage.getItem("accessToken");
 
-        const response = await fetch(`${process.env.REACT_APP_DONG10_BASEURL}/products/search`, {
+        const response = await fetch(`${import.meta.env.REACT_APP_DONG10_BASEURL}/products/search`, {
           method: 'GET',
           headers: {
             'Authorization': `Bearer ${token}`,

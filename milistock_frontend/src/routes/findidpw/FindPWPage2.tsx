@@ -39,7 +39,7 @@ function FindPWPage2() {
     const submitData = { ...state, ...data };
     const response = await axios({
       method: "post",
-      url: `${process.env.REACT_APP_DONG10_BASEURL}/members/help/pwInquiry`,
+      url: `${import.meta.env.REACT_APP_DONG10_BASEURL}/members/help/pwInquiry`,
       data: submitData,
     });
 

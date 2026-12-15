@@ -114,7 +114,7 @@ function LogInPage() {
   const onSubmit = async (data: any) => {
     const response = await axios({
       method: "post",
-      url: `${process.env.REACT_APP_DONG10_BASEURL}/members/login`,
+      url: `${import.meta.env.REACT_APP_DONG10_BASEURL}/members/login`,
       data: data,
     });
 

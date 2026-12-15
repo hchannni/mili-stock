@@ -37,7 +37,7 @@ function JoinPage() {
   const onSubmit = async (data: any) => {
     const response = await axios({
       method: "post",
-      url: `${process.env.REACT_APP_DONG10_BASEURL}/members/identity`,
+      url: `${import.meta.env.REACT_APP_DONG10_BASEURL}/members/identity`,
       data: data,
     });
 

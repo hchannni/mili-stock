@@ -31,7 +31,7 @@ function EditPersonalInfo() {
     const getUserInfo = async () => {
       const response = await axios({
         method: "get",
-        url: `${process.env.REACT_APP_DONG10_BASEURL}/members/edit/getInfo`,
+        url: `${import.meta.env.REACT_APP_DONG10_BASEURL}/members/edit/getInfo`,
         data: null,
         headers: {
           Authorization: `Bearer ${accessToken}`,

@@ -1,14 +1,11 @@
 import React, { useRef, useEffect } from "react";
 import { styled } from "styled-components";
-import Slider from "react-slick";
+import SlickModule from "react-slick";
 import HotCard from "../Hotitem/HotCard";
 
-const Container = styled.div`
-  height: 216px;
-  padding: 8px 0px 8px 20px;
-  overflow: hidden;
-  `
-
+// react-slick is CommonJS (exports.default). Webpack unwrapped that automatically;
+// Vite can hand back the whole module object, so unwrap it here.
+const Slider = SlickModule.default ?? SlickModule;
 
 const Container = styled.div`
   height: 216px;

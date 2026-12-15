@@ -48,7 +48,7 @@ function JoinPage3() {
     // 2. 회원가입 API Call
     const response = await axios({
       method: "post",
-      url: `${process.env.REACT_APP_DONG10_BASEURL}/members/signup`,
+      url: `${import.meta.env.REACT_APP_DONG10_BASEURL}/members/signup`,
       data: submitData,
     });
     const { status, reason } = response.data;

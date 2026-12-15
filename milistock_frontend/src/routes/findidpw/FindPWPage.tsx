@@ -49,7 +49,7 @@ function FindPWPage() {
   const onSubmit = async (data: any) => {
     const response = await axios({
       method: "post",
-      url: `${process.env.REACT_APP_DONG10_BASEURL}/members/help/idCheck`,
+      url: `${import.meta.env.REACT_APP_DONG10_BASEURL}/members/help/idCheck`,
       data: data,
     });
 

@@ -139,7 +139,7 @@ function SearchPage() {
 
     const response = await axios({
       method: 'get',
-      url: `${process.env.REACT_APP_DONG10_BASEURL}/products/search`,
+      url: `${import.meta.env.REACT_APP_DONG10_BASEURL}/products/search`,
       params: { keyword: keyword, sortBy: 'newer' },
       headers: {
         Authorization: `Bearer ${accessToken}`,
@@ -160,7 +160,7 @@ function SearchPage() {
     try {
       const token = localStorage.getItem('accessToken');
       const response = await fetch(
-        `${process.env.REACT_APP_DONG10_BASEURL}/carts/productNumber/${item.productNumber}`,
+        `${import.meta.env.REACT_APP_DONG10_BASEURL}/carts/productNumber/${item.productNumber}`,
         {
           method: 'POST',
           headers: {
@@ -185,7 +185,7 @@ function SearchPage() {
       try {
         const token = localStorage.getItem('accessToken');
         const response = await fetch(
-          `${process.env.REACT_APP_DONG10_BASEURL}/hearts/product/${item.productNumber}`,
+          `${import.meta.env.REACT_APP_DONG10_BASEURL}/hearts/product/${item.productNumber}`,
           {
             method: 'POST',
             headers: {
@@ -217,7 +217,7 @@ function SearchPage() {
         console.log('isHeart==true');
         const token = localStorage.getItem('accessToken');
         const response = await fetch(
-          `${process.env.REACT_APP_DONG10_BASEURL}/hearts/product/${item.productNumber}`,
+          `${import.meta.env.REACT_APP_DONG10_BASEURL}/hearts/product/${item.productNumber}`,
           {
             method: 'DELETE',
             headers: {

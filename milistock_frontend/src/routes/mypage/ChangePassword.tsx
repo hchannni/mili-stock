@@ -60,7 +60,7 @@ function ChangePassword() {
 
     const response = await axios({
       method: "post",
-      url: `${process.env.REACT_APP_DONG10_BASEURL}/members/edit/pwChange`,
+      url: `${import.meta.env.REACT_APP_DONG10_BASEURL}/members/edit/pwChange`,
       data: data,
       headers: {
         Authorization: `Bearer ${accessToken}`,

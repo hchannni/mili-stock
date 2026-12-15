@@ -66,7 +66,7 @@ function CartPage() {
   useEffect(() => {
     const token = localStorage.getItem("accessToken");
     if (token) {
-      fetch(`${process.env.REACT_APP_DONG10_BASEURL}/carts`, {
+      fetch(`${import.meta.env.REACT_APP_DONG10_BASEURL}/carts`, {
         headers: {
           Authorization: `Bearer ${token}`,
         },
@@ -103,7 +103,7 @@ function CartPage() {
     const token = localStorage.getItem("accessToken");
 
     fetch(
-      `${process.env.REACT_APP_DONG10_BASEURL}/carts/productNumber/${productNumber}`,
+      `${import.meta.env.REACT_APP_DONG10_BASEURL}/carts/productNumber/${productNumber}`,
       {
         method: "DELETE",
         headers: {
@@ -131,7 +131,7 @@ function CartPage() {
     const token = localStorage.getItem("accessToken");
 
     fetch(
-      `${process.env.REACT_APP_DONG10_BASEURL}/carts/increaseCount/productNumber/${productNumber}/by/${quantityAdded}`,
+      `${import.meta.env.REACT_APP_DONG10_BASEURL}/carts/increaseCount/productNumber/${productNumber}/by/${quantityAdded}`,
       {
         method: "PUT",
         headers: {
@@ -173,7 +173,7 @@ function CartPage() {
     const token = localStorage.getItem("accessToken");
 
     fetch(
-      `${process.env.REACT_APP_DONG10_BASEURL}/carts/decreaseCount/productNumber/${productNumber}/by/${quantitySubtracted}`,
+      `${import.meta.env.REACT_APP_DONG10_BASEURL}/carts/decreaseCount/productNumber/${productNumber}/by/${quantitySubtracted}`,
       {
         method: "PUT",
         headers: {
@@ -227,7 +227,7 @@ function CartPage() {
       try {
         const token = localStorage.getItem("accessToken");
         const response = await fetch(
-          `${process.env.REACT_APP_DONG10_BASEURL}/hearts/product/${productNumber}`,
+          `${import.meta.env.REACT_APP_DONG10_BASEURL}/hearts/product/${productNumber}`,
           {
             method: "POST",
             headers: {
@@ -269,7 +269,7 @@ function CartPage() {
         console.log("heart!=null");
         const token = localStorage.getItem("accessToken");
         const response = await fetch(
-          `${process.env.REACT_APP_DONG10_BASEURL}/hearts/product/${productNumber}`,
+          `${import.meta.env.REACT_APP_DONG10_BASEURL}/hearts/product/${productNumber}`,
           {
             method: "DELETE",
             headers: {

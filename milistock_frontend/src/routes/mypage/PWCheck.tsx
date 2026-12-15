@@ -54,7 +54,7 @@ function PWCheck() {
     // header에 accessToken을 bearerToken 방식으로 넣어줘야 함.
     const response = await axios({
       method: "post",
-      url: `${process.env.REACT_APP_DONG10_BASEURL}/members/edit/pwCheck`,
+      url: `${import.meta.env.REACT_APP_DONG10_BASEURL}/members/edit/pwCheck`,
       data: data,
       headers: {
         Authorization: `Bearer ${accessToken}`,

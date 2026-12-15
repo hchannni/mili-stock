@@ -172,7 +172,7 @@ const ProductForm: React.FC = () => {
             };
             console.log('onsubmit triggered!1')
             const response = await axios.post(
-                `${process.env.REACT_APP_DONG10_BASEURL}/products/create`,
+                `${import.meta.env.REACT_APP_DONG10_BASEURL}/products/create`,
                 formDataForSubmission,
                 { headers }
             );
